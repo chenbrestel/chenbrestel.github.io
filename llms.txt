@@ -1,0 +1,14 @@
+# chenbrestel.github.io
+
+> Personal static site by Chen Brestel: study pages in Hebrew on Torah and Talmud, science notes, and family pages.
+
+## Torah and Talmud
+
+- [Torah tools and study pages](https://chenbrestel.github.io/torah/Torah.html): index of Torah study resources.
+- [Bekhorot (Talmud Bavli, Bekhorot 38a–61a): questions and summary per folio side](https://chenbrestel.github.io/torah/talmud/bekhorot_38a-61a_summary.html): Hebrew study guide covering blemishes of firstborn animals, tumtum and androgynos, priestly blemishes, firstborn inheritance and redemption, and the animal tithe. Each section links to its folio on Sefaria.
+
+## Science
+
+- [Protein engineering](https://chenbrestel.github.io/science/protein_engineering): notes on protein engineering.
+- [Computer vision](https://chenbrestel.github.io/science/computer_vision)
+- [Job hunt](https://chenbrestel.github.io/science/job_hunt)
