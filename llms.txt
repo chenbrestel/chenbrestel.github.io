@@ -13,4 +13,4 @@
 - [Protein engineering](https://chenbrestel.github.io/science/protein_engineering): notes on protein engineering.
 - [Eye Health Innovation Webinars (Lirot, Dec 2026)](https://chenbrestel.github.io/science/5787/lirot_eye_health_webinars_5787.html): four free Zoom webinars in Hebrew by the Lirot association, 13–27 Dec 2026, on retinal diseases and AMD, hereditary retinal diseases, uveitis, and diabetes and eye health, with speakers, dates and a registration link.
 - [Computer vision](https://chenbrestel.github.io/science/computer_vision)
-- [Job hunt](https://chenbrestel.github.io/science/job_hunt)
+- [Job hunt resources](https://chenbrestel.github.io/science/job_hunt/job_hunt.html): job search resources: the SecretHunter AI-powered job platform, and WhatsApp job groups for AI/ML/DL roles, medical data science and biomedicine (MeDS Israel community), and biz-dev, customer service, partnerships, marketing and sales roles.
