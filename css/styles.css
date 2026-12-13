@@ -274,3 +274,10 @@ ul {
     flex: 1 1 100%;
   }
 }
+/* Embedded external page (iframe) */
+.embed-frame {
+  width: 100%;
+  height: 1800px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
