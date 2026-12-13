@@ -1,6 +1,7 @@
 ---
 name: geo-seo-page
 description: Optimize a static HTML page of this site for search engines and LLM answer engines (GEO/SEO) — head meta, canonical, JSON-LD, Open Graph, TL;DR lead, topical TOC, Sefaria/source links, semantic markup, a11y/print/dark CSS, sitemap, robots.txt and llms.txt. Use when the user asks for GEO, SEO, "optimize page for search or LLMs", or to add meta/JSON-LD/sitemap entries to a page. Argument: path to the HTML file.
+model: sonnet
 ---
 
 # geo-seo-page
@@ -9,7 +10,7 @@ Apply the GEO/SEO treatment that was first worked out on `torah/talmud/bekhorot_
 
 ## Procedure
 
-1. **Read the target page**, `sitemap.xml`, and the nearest parent index (e.g. `torah/Torah.html`, `science/`) to learn conventions and existing links.
+1. **Read the target page.** Don't read `sitemap.xml` or the parent index whole: `grep` them for the page's path and for one sibling entry to copy the format. Open the reference implementation only if the target page has nothing similar to copy.
 2. **Infer** language/direction (`lang`, `dir`), topic, title, and canonical URL (`BASE + relative path`).
 3. **Head**: 
    - `<title>` = specific topic + scope + site-level keyword(s), in the page's language; add an English alternate in the title if the audience is bilingual.
@@ -22,8 +23,8 @@ Apply the GEO/SEO treatment that was first worked out on `torah/talmud/bekhorot_
    - A topical table of contents that groups sections into chapters with anchor links, not only raw labels.
    - Stable, readable anchors and a visible link to each primary source (e.g. Sefaria per folio for Talmud pages).
 5. **Semantics & a11y**: skip link to `#main`, labelled `<nav aria-label>`, `:focus-visible` outline, print stylesheet, dark mode under `prefers-color-scheme`, `break-inside: avoid` on sections. Check colour contrast for small text.
-6. **Site files**: add the canonical URL with `<lastmod>` to `sitemap.xml`; create `robots.txt` (allow crawlers, including GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, and point to the sitemap) and `llms.txt` (one-paragraph description and links) if missing; link the page from its parent index.
-7. **Verify**: open the page at phone width (no horizontal scroll), validate JSON-LD (Rich Results Test / schema.org validator), HTML validator, Lighthouse SEO and Accessibility ≥ 95 where possible.
+6. **Site files**: add the canonical URL with `<lastmod>` to `sitemap.xml`; add one line for the page to `llms.txt`; link the page from its parent index. (`robots.txt` already exists; don't touch it.)
+7. **Verify locally, no browser**: check that every `ld+json` block parses — `python3 -c 'import json,re,sys; [json.loads(b) for b in re.findall(r"<script type=\"application/ld\+json\">(.*?)</script>", open(sys.argv[1]).read(), re.S)]; print("ok")' PAGE.html` — and that `sitemap.xml` is well-formed (`xmllint --noout sitemap.xml`). Don't run Lighthouse, online validators or browser screenshots unless the user asks.
 
 ## Rules
 
